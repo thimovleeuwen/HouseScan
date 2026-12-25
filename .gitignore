@@ -1,0 +1,19 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+
+# Your own Apple team
+Config/Local.xcconfig
+
+# Scans and exports of real houses never belong here
+Houses/
+frames/
+photo3d/
+*.armap
+*.depth
+*.usdz
+*.pdf
+*.jpg
+*.jpeg
+*.heic
